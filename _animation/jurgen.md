@@ -34,7 +34,8 @@ customExcerpt:
         <tr><td colspan="2"><br><hr>CREW
           <hr></td></tr><tr><td>Created, Written & Directed by</td><td>Millie Holten</td></tr><tr><td>
         Producer</td><td>Nicholas Colla</td></tr><tr><td>
-          Boards / Animation</td><td>Dale Anderson</td></tr><tr><td>
+        Boards</td><td>Millie Holten</td></tr><tr><td>
+          Animation</td><td>Dale Anderson</td></tr><tr><td>
           Design</td><td>Millie Holten & Evie Hilliar</td></tr></table><br>
         <hr>GENRE
         <hr>
