@@ -163,13 +163,13 @@ layout: default
                         <p>We reserve the right to change this Privacy Policy at any time. We will notify you of this by
                             posting an updated version of the policy on the Website.</p>
                             <h3>YOUR RIGHTS</h3>
-                            <p>It&#39;s your personal data and you have certain rights relating to it. When it comes to marketing communications, you can ask us not to send you these at any time - just follow the unsubscribe instructions contained in the marketing communication, or send your request to <a href="mailto:producers@latenitefilms.com">producers@latenitefilms.com</a>.</p>
+                            <p>It&#39;s your personal data and you have certain rights relating to it. When it comes to marketing communications, you can ask us not to send you these at any time - just follow the unsubscribe instructions contained in the marketing communication, or send your request to <a href="mailto:hello@latenitefilms.com">hello@latenitefilms.com</a>.</p>
                             <p>You also have rights to:</p>
                             <ul><li>know what personal data we hold about you, and to make sure it&#39;s correct and up to date</li>
                             <li>request a copy of your personal data, or ask us to restrict processing your personal data or delete it</li>
                         <li>object to our continued processing of your personal data</li></ul>
-                        <p>You can exercise these rights at any time by sending an email to <a href="mailto:producers@latenitefilms.com">producers@latenitefilms.com</a>.</p>
-                        <p>If you&#39;re not happy with how we are processing your personal data, please let us know by sending an email to <a href="mailto:producers@latenitefilms.com">producers@latenitefilms.com</a>. We will review and investigate your complaint, and try to get back to you within a reasonable time frame. You can also complain to your local data protection authority. They will be able to advise you how to submit a complaint.</p>
+                        <p>You can exercise these rights at any time by sending an email to <a href="mailto:hello@latenitefilms.com">hello@latenitefilms.com</a>.</p>
+                        <p>If you&#39;re not happy with how we are processing your personal data, please let us know by sending an email to <a href="mailto:hello@latenitefilms.com">hello@latenitefilms.com</a>. We will review and investigate your complaint, and try to get back to you within a reasonable time frame. You can also complain to your local data protection authority. They will be able to advise you how to submit a complaint.</p>
                         <h3>HOW TO CONTACT US</h3>
                         <p>We&#39;re always keen to hear from you. If you&#39;re curious about what personal data we hold about you or you have a question or feedback for us on this notice, our websites or services, please get in touch.</p>
                         <p>We prefer to communicate with you by email - this ensures that you&#39;re put in contact with the right person, in the right location, and in accordance with any regulatory time frames.</p>

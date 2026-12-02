@@ -9,7 +9,7 @@ url: "https://latenitefilms.com" # The base hostname & protocol for your site. U
 #twitter: latenitefilms
 
 # Contact
-email: "producers@latenitefilms.com"
+email: "hello@latenitefilms.com"
 permalink: /:categories/:title/
 
 # Use this for production
@@ -76,4 +76,3 @@ collections:
       - palindromes.md
       - rocketman.md
       - time-trap.md
-  
