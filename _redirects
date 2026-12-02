@@ -1,0 +1,10 @@
+https://www.latenitefilms.com/* https://latenitefilms.com/:splat 301
+/2006/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2007/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2008/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2009/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2010/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2011/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2012/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2013/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
+/2014/:month/:day/:slug/ https://latenitefilms.com/blog/:slug/ 301
