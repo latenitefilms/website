@@ -1664,7 +1664,7 @@ hr.margin_bottom {
 #details .imdb:hover, #details:hover .youtube:hover, #details img.project-vimeo:hover{
   filter: none !important;
 }
- #details:hover .youtube:hover #youtube-paths path{
+#lightoff:checked~#details:hover .youtube:hover #youtube-paths path{
   fill:white !important;
  }
 
