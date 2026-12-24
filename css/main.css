@@ -1607,7 +1607,8 @@ hr.margin_bottom {
 }
 
 #details .youtube {
-  filter: grayscale();
+  filter: grayscale()contrast(3);
+  padding: 1em 0;
 }
 
 #details .instagram {
@@ -1663,6 +1664,9 @@ hr.margin_bottom {
 #details .imdb:hover, #details:hover .youtube:hover, #details img.project-vimeo:hover{
   filter: none !important;
 }
+ #details:hover .youtube:hover #youtube-paths path{
+  fill:white !important;
+ }
 
 #details iframe {
   max-height: calc((50vw - 6rem) / 16 * 9);
